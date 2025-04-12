@@ -35,6 +35,43 @@ struct Layout : Rectangle {
         
 }; // struct Layout
 
+struct RowLayout {
+
+    float spacing;
+
+    float append(std::derived_from<Rectf> auto &...items);
+
+private:
+
+    std::list<Widget *> widgets_;
+    float shift_;
+
+};
+
+struct ColumnLayout {
+
+    void spacing(float value) { spacing_ = value; }
+
+    size_t count() const { return content_.size(); }
+    float spacing() const { return spacing_; }
+
+    operator[]
+
+    float append(std::derived_from<Widget> auto &...widgets) {
+
+    }
+
+    float append(std::derived_from<Widget> widget) {
+
+    }
+
+private:
+
+    std::deque<Widget *> content_;
+    float spacing_, shift_;
+
+};
+
 struct GridLayout : Rectangle {
 
     int rows, columns;

@@ -6,7 +6,7 @@
 #include <initializer_list>
 #include "layout.hh"
 #include "rectangle.hh"
-#include "text.hh"
+#include "text-util.hh"
 
 // multiple text effects can stack
 // effects are applied in the order that they are declared

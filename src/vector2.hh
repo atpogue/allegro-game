@@ -24,8 +24,8 @@ struct Vector2 {
 
 };
 
-using Vector2d = Vector2<double>;
-using Vector2f = Vector2<float>;
-using Vector2i = Vector2<int>;
-using Vector2u = Vector2<unsigned>;
+using Vec2D = Vector2<double>;
+using Vec2F = Vector2<float>;
+using Vec2I = Vector2<int>;
+using Vec2U = Vector2<unsigned>;
 
